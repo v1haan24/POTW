@@ -1,0 +1,53 @@
+seeds per setting: 50
+
+learning rate and momentum, 1425 epochs
+grid momentum=0.0 lr=0.02 solved=0
+grid momentum=0.0 lr=0.04 solved=0
+grid momentum=0.0 lr=0.06 solved=0
+grid momentum=0.0 lr=0.08 solved=0
+grid momentum=0.0 lr=0.1 solved=0
+grid momentum=0.0 lr=0.12 solved=0
+grid momentum=0.0 lr=0.14 solved=0
+grid momentum=0.0 lr=0.2 solved=0
+grid momentum=0.0 lr=0.3 solved=9
+grid momentum=0.0 lr=0.4 solved=32
+grid momentum=0.5 lr=0.02 solved=0
+grid momentum=0.5 lr=0.04 solved=0
+grid momentum=0.5 lr=0.06 solved=0
+grid momentum=0.5 lr=0.08 solved=0
+grid momentum=0.5 lr=0.1 solved=0
+grid momentum=0.5 lr=0.12 solved=2
+grid momentum=0.5 lr=0.14 solved=6
+grid momentum=0.5 lr=0.2 solved=32
+grid momentum=0.5 lr=0.3 solved=49
+grid momentum=0.5 lr=0.4 solved=50
+grid momentum=0.9 lr=0.02 solved=3
+grid momentum=0.9 lr=0.04 solved=49
+grid momentum=0.9 lr=0.06 solved=39
+grid momentum=0.9 lr=0.08 solved=27
+grid momentum=0.9 lr=0.1 solved=19
+grid momentum=0.9 lr=0.12 solved=10
+grid momentum=0.9 lr=0.14 solved=4
+grid momentum=0.9 lr=0.2 solved=0
+grid momentum=0.9 lr=0.3 solved=0
+grid momentum=0.9 lr=0.4 solved=0
+
+training length, paper settings
+length epochs=500 solved=1
+length epochs=1425 solved=19
+length epochs=3000 solved=27
+length epochs=5000 solved=32
+length epochs=20000 solved=46
+
+hidden units, paper settings
+width hidden=1 solved=0
+width hidden=2 solved=19
+width hidden=3 solved=12
+width hidden=4 solved=8
+width hidden=8 solved=2
+
+failed runs, paper settings
+failed=31 never_say_symmetric=30 median_correct=56
+
+weights of solved runs
+solved=19 mirrored=19 median_ratio=1:1.99:3.97
