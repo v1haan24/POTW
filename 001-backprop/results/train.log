@@ -1,0 +1,35 @@
+epoch     1 | error 5.23069
+epoch   100 | error 3.54337
+epoch   200 | error 3.48020
+epoch   300 | error 2.53668
+epoch   400 | error 0.48444
+epoch   500 | error 0.10580
+epoch   600 | error 0.04875
+epoch   700 | error 0.03002
+epoch   800 | error 0.02119
+epoch   900 | error 0.01616
+epoch  1000 | error 0.01295
+epoch  1100 | error 0.01075
+epoch  1200 | error 0.00916
+epoch  1300 | error 0.00795
+epoch  1400 | error 0.00701
+epoch  1425 | error 0.00681
+final error 0.00680 | correct 64/64
+
+input to hidden
+[[ -8.15   8.14]
+ [-10.85  10.84]
+ [  5.35  -5.35]
+ [ -5.35   5.35]
+ [ 10.84 -10.84]
+ [  8.14  -8.14]]
+
+hidden bias
+[[-2. -2.]]
+
+hidden to output
+[[-16.12]
+ [-16.12]]
+
+output bias
+[[7.31]]
