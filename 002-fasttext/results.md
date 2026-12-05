@@ -28,18 +28,13 @@ Learning rates were selected based on validation accuracy.
 
 | Model | Paper accuracy | Reproduced accuracy | Training time |
 |---|---:|---:|---:|
-| Unigrams | 91.50% | 91.32% | 45.8s |
-| Bigrams | 92.50% | 92.47% | 56.5s |
+| Unigrams | 91.50% | 91.32% | 44.0s |
+| Bigrams | 92.50% | 92.47% | 47.5s |
 
 These results were obtained with the current simplified implementation. Times measure end-to-end fitting (including vocabulary, initialization and feature encoding), excluding tuning and test evaluation.
 
 Both models use dimension 10, seed 0, minimum count 1, float32 weights, flat softmax, online SGD and linear learning-rate decay. The bigram model uses 10 million CRC32 hash buckets; unigrams allocate none. Tuning uses a stratified 10% training-only validation split, then fits on the full training set.
-<details>
-<summary><b>Terminal Output — AG News Benchmark</b></summary>
-
-![AG News benchmark](assets/ag-news.png)
-
-</details>
+Full output of the latest run: [results/ag_news.log](results/ag_news.log).
 
 ### Training loss
 
@@ -54,7 +49,7 @@ Both models use dimension 10, seed 0, minimum count 1, float32 weights, flat sof
 ### Observations
 
 - Adding word bigrams improved test accuracy by 1.15 percentage points.
-- Bigram training took approximately 23% longer than unigram training.
+- Bigram training took approximately 8% longer than unigram training in the latest run (23% in an earlier one), so timing varies between runs.
 - The best initial learning rates were 0.5 for unigrams and 0.25 for bigrams.
 - The bigram implementation achieved an accuracy within 0.03 percentage points of the original paper.
 - The results above are from the simplified version, not the earlier implementation.
@@ -64,6 +59,14 @@ Both models use dimension 10, seed 0, minimum count 1, float32 weights, flat sof
 This is an independent educational implementation using NumPy and single-threaded SGD. The original fastText implementation uses optimized C++ and asynchronous multicore training.
 
 These results reproduce the AG News classification experiment, not the entire paper. Results are from a single benchmark run, rather than an average across multiple random seeds.
+
+## Graphs
+
+Ablation runs (2M buckets, fixed learning rate 0.25). See [ablations](ablation.md).
+
+![Ablation accuracy](assets/ablation-accuracy.png)
+
+![Training loss](assets/training-loss.png)
 
 ## Reproduce
 

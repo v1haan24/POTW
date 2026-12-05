@@ -1,0 +1,22 @@
+lr=0.05: validation accuracy 91.65%
+lr=0.1: validation accuracy 91.61%
+lr=0.25: validation accuracy 91.72%
+lr=0.5: validation accuracy 91.73%
+Epoch 1: loss = 0.3717
+Epoch 2: loss = 0.2487
+Epoch 3: loss = 0.2092
+Epoch 4: loss = 0.1792
+Epoch 5: loss = 0.1532
+N-gram 1 seed 0: 91.32% | paper 91.5% | train 44.0s
+RESULT N-gram 1: 91.32 +/- 0.00% over 1 seed(s)
+lr=0.05: validation accuracy 91.70%
+lr=0.1: validation accuracy 92.28%
+lr=0.25: validation accuracy 92.53%
+lr=0.5: validation accuracy 92.42%
+Epoch 1: loss = 0.4070
+Epoch 2: loss = 0.1661
+Epoch 3: loss = 0.0916
+Epoch 4: loss = 0.0518
+Epoch 5: loss = 0.0342
+N-gram 2 seed 0: 92.47% | paper 92.5% | train 47.5s
+RESULT N-gram 2: 92.47 +/- 0.00% over 1 seed(s)

@@ -10,19 +10,14 @@ Baseline: dimension 10, bigrams, 2 million buckets and flat softmax. The main be
 
 | Experiment | Dimension | N-grams | Buckets | Loss function | Accuracy | Training time |
 |---|---:|---:|---:|---|---:|---:|
-| Baseline | 10 | 2 | 2M | Softmax | 92.50% | 48.7s |
-| Unigrams | 10 | 1 | None | Softmax | 91.38% | 36.7s |
-| Trigrams | 10 | 3 | 2M | Softmax | 92.47% | 67.6s |
-| Larger embeddings | 50 | 2 | 2M | Softmax | 92.59% | 81.4s |
-| Hierarchical softmax | 10 | 2 | 2M | Hierarchical | 92.13% | 59.9s |
-| Smaller hash table | 10 | 2 | 100K | Softmax | 91.97% | 53.2s |
+| Baseline | 10 | 2 | 2M | Softmax | 92.50% | 51.9s |
+| Unigrams | 10 | 1 | None | Softmax | 91.38% | 42.9s |
+| Trigrams | 10 | 3 | 2M | Softmax | 92.47% | 70.7s |
+| Larger embeddings | 50 | 2 | 2M | Softmax | 92.59% | 83.3s |
+| Hierarchical softmax | 10 | 2 | 2M | Hierarchical | 92.13% | 50.0s |
+| Smaller hash table | 10 | 2 | 100K | Softmax | 91.97% | 45.3s |
 
-<details>
-<summary><b>Terminal Output — Ablations & Experiments</b></summary>
-
-![Ablations & Experiments](assets/ablations.png)
-
-</details>
+Full output of the latest run: [results/ablations.log](results/ablations.log).
 
 The unigram run receives the same bucket setting but allocates no hash rows.
 
@@ -41,14 +36,22 @@ The unigram run receives the same bucket setting but allocates no hash rows.
 - Bigrams improved accuracy by 1.12 percentage points compared with unigrams, supporting the paper's use of word n-grams.
 - Trigrams reduced training loss but did not improve test accuracy.
 - Increasing the embedding dimension from 10 to 50 provided only a small accuracy improvement despite considerably longer training.
-- Hierarchical softmax was slower on AG News, likely because the dataset has only four classes and tree traversal introduces additional overhead. This does not establish that hierarchical softmax is slower for large label spaces; that would need a separate scaling experiment.
+- Hierarchical softmax was slightly less accurate than flat softmax. Its training time was higher in an earlier run and slightly lower in the latest one, so these runs do not show a speed difference. AG News has only four classes; large label spaces would need a separate scaling experiment.
 - Reducing the hash table from 2 million to 100,000 buckets reduced accuracy by 0.53 percentage points, potentially due to increased hash collisions.
 - The baseline bigram model matched the paper's reported AG News accuracy of 92.50%.
 
-These results are from the current simplified implementation, with single experimental runs. The smaller hash table was also slower in this run; timing variation was not measured. Small accuracy differences may not be statistically significant.
+These results are from the current simplified implementation, with single experimental runs. Training times changed noticeably between runs, so small timing differences should not be interpreted. Small accuracy differences may not be statistically significant.
 
 ### Reproduce
 
 ```bash
 python -m experiments.ablations
 ```
+
+## Graphs
+
+Generated from `results/ablations.log` with `python -m experiments.plots`.
+
+![Ablation accuracy](assets/ablation-accuracy.png)
+
+![Training loss](assets/training-loss.png)

@@ -39,7 +39,7 @@ python -m experiments.ag_news
 python -m experiments.ablations
 ```
 
-These download AG News into `data/` and print test accuracy and training time. The benchmark uses 10 million buckets for bigrams (roughly 400 MB for embeddings alone); use `--buckets 100000` for a lighter run. The ablations vary n-grams, dimension, loss and bucket count.
+These download AG News into `data/`, print test accuracy and training time, and save the output to `results/`. Run `python -m experiments.plots` after the ablations to redraw the graphs. Use `--seeds 3` with `ag_news` to average over several seeds. The benchmark uses 10 million buckets for bigrams (roughly 400 MB for embeddings alone); use `--buckets 100000` for a lighter run. The ablations vary n-grams, dimension, loss and bucket count.
 
 The current simplified implementation reaches **91.32% with unigrams and 92.47% with bigrams** on AG News. See [results](results.md), [ablations](ablation.md) and [paper notes](notes.md).
 
