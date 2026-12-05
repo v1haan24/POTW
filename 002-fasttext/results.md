@@ -68,6 +68,14 @@ Ablation runs (2M buckets, fixed learning rate 0.25). See [ablations](ablation.m
 
 ![Training loss](assets/training-loss.png)
 
+### Tuning and paper comparison
+
+Generated from `results/ag_news.log` with `python -m experiments.more_plots`.
+
+![Learning rate tuning](assets/lr-tuning.png)
+
+![Paper comparison](assets/paper-comparison.png)
+
 ## Reproduce
 
 ```bash
