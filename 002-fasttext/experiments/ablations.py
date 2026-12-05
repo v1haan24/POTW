@@ -1,6 +1,7 @@
 from time import perf_counter
 from experiments.ag_news import load_data
 from src.train import fit, accuracy
+from experiments.log import run_logged
 
 
 def main():
@@ -17,4 +18,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    run_logged('ablations', main)
