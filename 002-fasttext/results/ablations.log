@@ -3,34 +3,112 @@ Epoch 2: loss = 0.1664
 Epoch 3: loss = 0.0919
 Epoch 4: loss = 0.0520
 Epoch 5: loss = 0.0344
-{'dim': 10, 'ngram': 2, 'buckets': 2000000, 'loss': 'softmax'} accuracy=92.50% | train=51.9s
+{'dim': 10, 'ngram': 2, 'buckets': 2000000, 'loss': 'softmax'} seed=0 accuracy=92.50% | train=24.3s
+Epoch 1: loss = 0.4051
+Epoch 2: loss = 0.1658
+Epoch 3: loss = 0.0916
+Epoch 4: loss = 0.0523
+Epoch 5: loss = 0.0344
+{'dim': 10, 'ngram': 2, 'buckets': 2000000, 'loss': 'softmax'} seed=1 accuracy=92.37% | train=23.0s
+Epoch 1: loss = 0.4041
+Epoch 2: loss = 0.1658
+Epoch 3: loss = 0.0919
+Epoch 4: loss = 0.0522
+Epoch 5: loss = 0.0344
+{'dim': 10, 'ngram': 2, 'buckets': 2000000, 'loss': 'softmax'} seed=2 accuracy=92.29% | train=24.5s
+RESULT Baseline (bigram): 92.39 +/- 0.09% over 3 seed(s)
 Epoch 1: loss = 0.3904
 Epoch 2: loss = 0.2478
 Epoch 3: loss = 0.2090
 Epoch 4: loss = 0.1804
 Epoch 5: loss = 0.1572
-{'dim': 10, 'ngram': 1, 'buckets': 2000000, 'loss': 'softmax'} accuracy=91.38% | train=42.9s
+{'dim': 10, 'ngram': 1, 'buckets': 2000000, 'loss': 'softmax'} seed=0 accuracy=91.38% | train=16.8s
+Epoch 1: loss = 0.3887
+Epoch 2: loss = 0.2476
+Epoch 3: loss = 0.2089
+Epoch 4: loss = 0.1804
+Epoch 5: loss = 0.1567
+{'dim': 10, 'ngram': 1, 'buckets': 2000000, 'loss': 'softmax'} seed=1 accuracy=91.53% | train=18.3s
+Epoch 1: loss = 0.3893
+Epoch 2: loss = 0.2471
+Epoch 3: loss = 0.2096
+Epoch 4: loss = 0.1803
+Epoch 5: loss = 0.1570
+{'dim': 10, 'ngram': 1, 'buckets': 2000000, 'loss': 'softmax'} seed=2 accuracy=91.32% | train=18.3s
+RESULT Unigrams: 91.41 +/- 0.09% over 3 seed(s)
 Epoch 1: loss = 0.4497
 Epoch 2: loss = 0.1398
 Epoch 3: loss = 0.0594
 Epoch 4: loss = 0.0313
 Epoch 5: loss = 0.0214
-{'dim': 10, 'ngram': 3, 'buckets': 2000000, 'loss': 'softmax'} accuracy=92.47% | train=70.7s
+{'dim': 10, 'ngram': 3, 'buckets': 2000000, 'loss': 'softmax'} seed=0 accuracy=92.47% | train=30.2s
+Epoch 1: loss = 0.4460
+Epoch 2: loss = 0.1393
+Epoch 3: loss = 0.0593
+Epoch 4: loss = 0.0313
+Epoch 5: loss = 0.0214
+{'dim': 10, 'ngram': 3, 'buckets': 2000000, 'loss': 'softmax'} seed=1 accuracy=92.47% | train=31.5s
+Epoch 1: loss = 0.4445
+Epoch 2: loss = 0.1402
+Epoch 3: loss = 0.0597
+Epoch 4: loss = 0.0315
+Epoch 5: loss = 0.0215
+{'dim': 10, 'ngram': 3, 'buckets': 2000000, 'loss': 'softmax'} seed=2 accuracy=92.43% | train=30.1s
+RESULT Trigrams: 92.46 +/- 0.02% over 3 seed(s)
 Epoch 1: loss = 0.4158
 Epoch 2: loss = 0.1665
 Epoch 3: loss = 0.0915
 Epoch 4: loss = 0.0517
 Epoch 5: loss = 0.0341
-{'dim': 50, 'ngram': 2, 'buckets': 2000000, 'loss': 'softmax'} accuracy=92.59% | train=83.3s
+{'dim': 50, 'ngram': 2, 'buckets': 2000000, 'loss': 'softmax'} seed=0 accuracy=92.59% | train=44.2s
+Epoch 1: loss = 0.4134
+Epoch 2: loss = 0.1659
+Epoch 3: loss = 0.0912
+Epoch 4: loss = 0.0518
+Epoch 5: loss = 0.0340
+{'dim': 50, 'ngram': 2, 'buckets': 2000000, 'loss': 'softmax'} seed=1 accuracy=92.51% | train=43.2s
+Epoch 1: loss = 0.4183
+Epoch 2: loss = 0.1666
+Epoch 3: loss = 0.0918
+Epoch 4: loss = 0.0521
+Epoch 5: loss = 0.0342
+{'dim': 50, 'ngram': 2, 'buckets': 2000000, 'loss': 'softmax'} seed=2 accuracy=92.37% | train=46.2s
+RESULT Dim 50: 92.49 +/- 0.09% over 3 seed(s)
 Epoch 1: loss = 0.4460
 Epoch 2: loss = 0.1863
 Epoch 3: loss = 0.1100
 Epoch 4: loss = 0.0692
 Epoch 5: loss = 0.0499
-{'dim': 10, 'ngram': 2, 'buckets': 2000000, 'loss': 'hs'} accuracy=92.13% | train=50.0s
+{'dim': 10, 'ngram': 2, 'buckets': 2000000, 'loss': 'hs'} seed=0 accuracy=92.13% | train=25.7s
+Epoch 1: loss = 0.4441
+Epoch 2: loss = 0.1868
+Epoch 3: loss = 0.1100
+Epoch 4: loss = 0.0694
+Epoch 5: loss = 0.0499
+{'dim': 10, 'ngram': 2, 'buckets': 2000000, 'loss': 'hs'} seed=1 accuracy=92.25% | train=26.8s
+Epoch 1: loss = 0.4416
+Epoch 2: loss = 0.1858
+Epoch 3: loss = 0.1104
+Epoch 4: loss = 0.0693
+Epoch 5: loss = 0.0499
+{'dim': 10, 'ngram': 2, 'buckets': 2000000, 'loss': 'hs'} seed=2 accuracy=92.09% | train=26.1s
+RESULT Hierarchical: 92.16 +/- 0.07% over 3 seed(s)
 Epoch 1: loss = 0.4091
 Epoch 2: loss = 0.1717
 Epoch 3: loss = 0.0996
 Epoch 4: loss = 0.0594
 Epoch 5: loss = 0.0399
-{'dim': 10, 'ngram': 2, 'buckets': 100000, 'loss': 'softmax'} accuracy=91.97% | train=45.3s
+{'dim': 10, 'ngram': 2, 'buckets': 100000, 'loss': 'softmax'} seed=0 accuracy=91.97% | train=23.2s
+Epoch 1: loss = 0.4053
+Epoch 2: loss = 0.1709
+Epoch 3: loss = 0.0993
+Epoch 4: loss = 0.0592
+Epoch 5: loss = 0.0396
+{'dim': 10, 'ngram': 2, 'buckets': 100000, 'loss': 'softmax'} seed=1 accuracy=92.01% | train=23.5s
+Epoch 1: loss = 0.4075
+Epoch 2: loss = 0.1717
+Epoch 3: loss = 0.1000
+Epoch 4: loss = 0.0597
+Epoch 5: loss = 0.0400
+{'dim': 10, 'ngram': 2, 'buckets': 100000, 'loss': 'softmax'} seed=2 accuracy=91.87% | train=23.9s
+RESULT 100K buckets: 91.95 +/- 0.06% over 3 seed(s)
