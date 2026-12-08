@@ -43,7 +43,6 @@ class FastText:
             loss, grad = hs.loss_and_grad(scores, codes)
             grad_hidden = self.B[rows].T @ grad
             self.B[rows] -= lr * np.outer(grad, hidden)
-        # add.at accumulates gradients even when a feature occurs several times.
         np.add.at(self.A, ids, -lr * grad_hidden / len(ids))
         return float(loss)
 

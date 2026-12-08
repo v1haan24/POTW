@@ -16,7 +16,6 @@ def build_vocab(texts, min_count=1):
 
 def features(words, vocab, ngram, buckets):
     ids = [vocab[word] for word in words if word in vocab]
-    # N-gram buckets start after the vocabulary rows in A.
     for n in range(2, ngram + 1):
         for i in range(len(words) - n + 1):
             phrase = ' '.join(words[i:i+n])

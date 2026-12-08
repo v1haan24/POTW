@@ -8,7 +8,6 @@ class HuffmanTree:
         self.children = {}
         heap = [(int(count), i) for i, count in enumerate(counts)]
         heapq.heapify(heap)
-        # Join the two least frequent nodes until only the root remains.
         while len(heap) > 1:
             a, left = heapq.heappop(heap)
             b, right = heapq.heappop(heap)
@@ -28,7 +27,6 @@ class HuffmanTree:
                 stack.append((right, rows + [node-self.k], codes + [1]))
 
     def top_k(self, B, hidden, k):
-        # Expand the most probable branch first, using negative log probabilities.
         heap = [(0., self.root)]
         labels, probs = [], []
         while heap and len(labels) < k:
@@ -45,7 +43,6 @@ class HuffmanTree:
 
 
 def loss_and_grad(scores, codes):
-    # Binary cross-entropy at each node of the correct label's path.
     loss = np.logaddexp(0, (1 - 2*codes) * scores).sum()
     probs = (1 + np.tanh(scores / 2)) / 2
     return loss, probs - codes

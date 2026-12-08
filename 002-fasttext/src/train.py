@@ -42,7 +42,6 @@ def accuracy(model, data):
 
 
 def tune(data, grid=(.05, .1, .25, .5), **settings):
-    # Stratified validation split, before building any vocabulary.
     rng = np.random.default_rng(settings.get('seed', 0))
     train, val = [], []
     for label in sorted({label for _, label in data}):

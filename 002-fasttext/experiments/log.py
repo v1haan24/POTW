@@ -18,7 +18,6 @@ class Tee:
 
 
 def run_logged(name, func):
-    # Print to the terminal and save to results/<name>.log (latest run only).
     Path('results').mkdir(exist_ok=True)
     with open(f'results/{name}.log', 'w', encoding='utf8') as f:
         with redirect_stdout(Tee(sys.stdout, f)):

@@ -7,7 +7,6 @@ import matplotlib.pyplot as plt
 
 def main():
     log = Path('results/ag_news.log').read_text(encoding='utf8')
-    # The log has all unigram tuning runs first, then all bigram runs.
     val = re.findall(r'lr=([\d.]+): validation accuracy ([\d.]+)%', log)
     mine = re.findall(r'RESULT N-gram \d: ([\d.]+)', log)
     paper = [91.5, 92.5]
