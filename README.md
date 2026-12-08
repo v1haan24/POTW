@@ -13,10 +13,10 @@ I pick a research paper, try to understand it, build the main idea myself and wr
 
 ## Paper archive
 
-| # | Paper | Domain | Implementation | Status |
-|---|---|---|---|---|
-| 001 | Learning Representations by Back-propagating Errors | Neural networks | [Code](./001-backprop) | Completed |
-| 002 | Bag of Tricks for Efficient Text Classification | NLP | [Code](./002-fasttext) | In progress |
+| # | Paper | Domain | Implementation | Side project | Status |
+|---|---|---|---|---|---|
+| 001 | Learning Representations by Back-propagating Errors | Neural networks | [Code](./001-backprop) | None | Completed |
+| 002 | Bag of Tricks for Efficient Text Classification | NLP | [Code](./002-fasttext) | [ALMOST](./002-fasttext/almost.md) | Completed |
 
 ## Why
 
