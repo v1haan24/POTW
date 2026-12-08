@@ -2,7 +2,7 @@
 
 Paper: *Bag of Tricks for Efficient Text Classification* (Facebook AI Research, 2016)
 
-**In one line:** You don't need a deep network for text classification. A simple model with a few tricks can achieve almost the same accuracy while being much faster.
+**Short version:** for text classification you often don't need a deep network. A linear model with a few tricks gets close in accuracy and trains far faster.
 
 ## 1. Problem
 
@@ -24,7 +24,7 @@ Text classification = give some text, predict its label.
 
 ## 2. Paper's idea
 
-Take a simple model and make it **smaller and faster**. Call it **fastText**.
+Keep the model simple and make it **smaller and faster**. They called it **fastText**.
 
 ---
 
@@ -54,7 +54,7 @@ The small representation is shared across all labels, allowing rare labels to be
 
 ---
 
-## 4. There were still problems, fixed using 3 tricks
+## 4. Three problems left, three tricks
 
 ### Trick 1: Hierarchical softmax (tree)
 
